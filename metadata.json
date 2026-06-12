@@ -1,0 +1,6 @@
+{
+  "name": "CampusMarket",
+  "description": "A trusted peer-to-peer campus marketplace for students to buy and sell textbooks, electronics, housing listings, and other college essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
